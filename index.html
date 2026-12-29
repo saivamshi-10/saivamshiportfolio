@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sai Vamshi Vankayala | Senior Web Developer & UI/UX Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Interactive Cursor Glow (Desktop) -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- Ambient Animated Background -->
+  <div class="bg-mesh" aria-hidden="true">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">
+        <span class="logo-mark">SV</span>
+        <span class="logo-text">Sai Vamshi</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="btn btn-primary btn-sm">Hire Me</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-badge">
+            <span class="pulse-dot"></span>
+            Available for Web & UI/UX Projects
+          </div>
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Sai Vamshi</span><br />
+            <span class="typing-wrapper">
+              <span id="typedRole">Senior Web Developer</span><span class="cursor-blink">|</span>
+            </span>
+          </h1>
+          <p class="hero-subtitle">
+            Creative and results-driven developer crafting responsive, user-friendly websites,
+            interactive UI components, and high-converting digital experiences using
+            HTML5, CSS3, JavaScript, React.js, WordPress, and Figma.
+          </p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              Explore My Work <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              Let's Talk <i class="fa-regular fa-paper-plane"></i>
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-num" data-target="10" data-suffix="+">0</span>
+              <span class="stat-label">Projects Delivered</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-num" data-target="2" data-suffix="+">0</span>
+              <span class="stat-label">Years Experience</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-num" data-target="100" data-suffix="%">0</span>
+              <span class="stat-label">Responsive Design</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="profile-card glass-card tilt-card">
+            <div class="profile-header">
+              <div class="avatar-ring">
+                <div class="avatar-inner">SV</div>
+              </div>
+              <div>
+                <h3>Sai Vamshi Vankayala</h3>
+                <p>Senior UI/UX & Web Developer</p>
+              </div>
+            </div>
+            <div class="profile-tags">
+              <span><i class="fa-brands fa-react"></i> React.js</span>
+              <span><i class="fa-brands fa-wordpress"></i> WordPress</span>
+              <span><i class="fa-brands fa-figma"></i> Figma</span>
+              <span><i class="fa-brands fa-js"></i> JavaScript</span>
+            </div>
+            <div class="profile-footer">
+              <div>
+                <i class="fa-solid fa-location-dot"></i> Sircilla, Telangana
+              </div>
+              <a href="#projects">
+                View Portfolio <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">About Me</span>
+          <h2 class="section-title">Designing experiences that <span class="gradient-text">convert & inspire</span></h2>
+        </div>
+        <div class="about-grid">
+          <div class="glass-card about-main reveal">
+            <p>
+              I am a creative and results-driven Web Developer with hands-on experience in designing,
+              developing, and maintaining responsive, user-friendly websites and web applications.
+              Skilled in HTML5, CSS3, JavaScript, React.js, Bootstrap, WordPress, and UI/UX design.
+            </p>
+            <p>
+              Experienced in independently developing end-to-end websites, building reusable UI components,
+              optimizing website performance, and delivering responsive digital solutions with a strong
+              focus on cross-browser compatibility and modern frontend development practices.
+            </p>
+            <div class="languages-bar">
+              <span class="lang-label"><i class="fa-solid fa-globe"></i> Languages:</span>
+              <span class="lang-pill">English (Fluent)</span>
+              <span class="lang-pill">Telugu (Fluent)</span>
+              <span class="lang-pill">Hindi (Intermediate)</span>
+            </div>
+          </div>
+          <div class="about-highlights reveal">
+            <div class="glass-card highlight-box">
+              <div class="highlight-icon"><i class="fa-solid fa-layer-group"></i></div>
+              <h3>End-to-End Delivery</h3>
+              <p>From Figma wireframes & prototypes to responsive deployment and SEO optimization.</p>
+            </div>
+            <div class="glass-card highlight-box">
+              <div class="highlight-icon"><i class="fa-solid fa-bolt"></i></div>
+              <h3>Performance First</h3>
+              <p>Clean code, image optimization, caching, and fast cross-browser load times.</p>
+            </div>
+            <div class="glass-card highlight-box">
+              <div class="highlight-icon"><i class="fa-solid fa-palette"></i></div>
+              <h3>Visual & Brand Design</h3>
+              <p>Social media flyers, marketing creatives, and cohesive UI systems in Photoshop & Canva.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Career Journey</span>
+          <h2 class="section-title">Work <span class="gradient-text">Experience</span></h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="glass-card timeline-card">
+              <div class="timeline-meta">
+                <span class="badge-period">Nov 2024 – Present</span>
+                <span class="company-tag">Absyn Solutions Pvt. Ltd.</span>
+              </div>
+              <h3>Senior UI/UX Designer</h3>
+              <p class="role-note">Part-time Freelance (Nov 2024 – Jul 2025) • Full-time Employee (Aug 2025 – Present)</p>
+              <ul class="timeline-list">
+                <li>Designed and developed end-to-end responsive websites independently using HTML, CSS, JavaScript, Bootstrap, React, and WordPress.</li>
+                <li>Delivered complete projects: <strong>Amrutha Hospital, Lepsy, HeartDoc, Aangan, Skinnu, Aadhakilo, Absyn Solutions, GMA Clinics, Voyage Connect</strong>.</li>
+                <li>Created UI wireframes, layouts, and interactive prototypes using Figma and Canva.</li>
+                <li>Designed social media flyers and marketing creatives using Canva and Adobe Photoshop.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="glass-card timeline-card">
+              <div class="timeline-meta">
+                <span class="badge-period">July 2023 – March 2024</span>
+                <span class="company-tag">9-Flights Services Pvt. Ltd.</span>
+              </div>
+              <h3>Software Trainee</h3>
+              <ul class="timeline-list">
+                <li>Contributed to the development of a travel booking platform (<strong>Travel Merry – Flights & Hotels</strong>).</li>
+                <li>Designed and developed responsive web pages using HTML, CSS, JavaScript, Bootstrap, React, and Node.js.</li>
+                <li>Implemented reusable UI components and user-friendly layouts focused on performance and usability.</li>
+                <li>Designed UI elements, banners, and visual assets using Photoshop, Canva, and Figma.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Selected Work</span>
+          <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+        </div>
+
+        <div class="filter-tabs reveal" id="filterTabs">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="web">Web / Travel</button>
+          <button class="filter-btn" data-filter="wordpress">WordPress</button>
+          <button class="filter-btn" data-filter="uiux">UI/UX & Brand</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <article class="glass-card project-card tilt-card reveal" data-category="web uiux">
+            <div class="project-top">
+              <div class="project-icon"><i class="fa-solid fa-plane-departure"></i></div>
+              <span class="project-cat">Web / Travel</span>
+            </div>
+            <h3>Travel Merry – Flights & Hotels</h3>
+            <p>Responsive travel booking platform designed with HTML, CSS, JavaScript, and Bootstrap, featuring brand-focused marketing creatives and .NET UI integration exposure.</p>
+            <div class="project-tags">
+              <span>HTML/CSS</span><span>JavaScript</span><span>Bootstrap</span><span>.NET UI</span>
+            </div>
+          </article>
+
+          <article class="glass-card project-card tilt-card reveal" data-category="wordpress uiux">
+            <div class="project-top">
+              <div class="project-icon"><i class="fa-solid fa-hospital"></i></div>
+              <span class="project-cat">WordPress</span>
+            </div>
+            <h3>Amrutha Hospitals</h3>
+            <p>Complete WordPress website developed independently with Elementor, Contact Form 7, clean patient-friendly navigation, image optimization, and Yoast SEO.</p>
+            <div class="project-tags">
+              <span>WordPress</span><span>Elementor</span><span>Yoast SEO</span><span>UI/UX</span>
+            </div>
+          </article>
+
+          <article class="glass-card project-card tilt-card reveal" data-category="wordpress uiux">
+            <div class="project-top">
+              <div class="project-icon"><i class="fa-solid fa-spa"></i></div>
+              <span class="project-cat">WordPress</span>
+            </div>
+            <h3>Skinnu</h3>
+            <p>Modern brand-aligned WordPress website featuring custom layouts, dynamic service pages, responsive mobile views, caching optimization, and accessibility focus.</p>
+            <div class="project-tags">
+              <span>WordPress</span><span>Responsive</span><span>SEO</span><span>Branding</span>
+            </div>
+          </article>
+
+          <article class="glass-card project-card tilt-card reveal" data-category="wordpress web">
+            <div class="project-top">
+              <div class="project-icon"><i class="fa-solid fa-building"></i></div>
+              <span class="project-cat">WordPress</span>
+            </div>
+            <h3>Absyn Solutions</h3>
+            <p>Corporate agency website handling end-to-end UI/UX, structure, deployment, dynamic content sections, and visual consistency across all screen sizes.</p>
+            <div class="project-tags">
+              <span>WordPress</span><span>Elementor</span><span>Performance</span>
+            </div>
+          </article>
+
+          <article class="glass-card project-card tilt-card reveal" data-category="web uiux">
+            <div class="project-top">
+              <div class="project-icon"><i class="fa-solid fa-globe"></i></div>
+              <span class="project-cat">Web / Travel</span>
+            </div>
+            <h3>Voyage Connect</h3>
+            <p>Travel experience and booking UI crafted for seamless navigation, responsive layouts, and premium user experience.</p>
+            <div class="project-tags">
+              <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Figma</span>
+            </div>
+          </article>
+
+          <article class="glass-card project-card tilt-card reveal" data-category="uiux web">
+            <div class="project-top">
+              <div class="project-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+              <span class="project-cat">UI/UX & Web</span>
+            </div>
+            <h3>HeartDoc, Lepsy & GMA Clinics</h3>
+            <p>Suite of healthcare digital platforms along with Aangan and Aadhakilo, delivered with custom UI wireframes, responsive frontend code, and social creatives.</p>
+            <div class="project-tags">
+              <span>Figma</span><span>Canva</span><span>Photoshop</span><span>Frontend</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Expertise</span>
+          <h2 class="section-title">Skills & <span class="gradient-text">Tools</span></h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="glass-card skill-group reveal">
+            <h3><i class="fa-solid fa-code"></i> Web Development</h3>
+            <div class="skill-chips">
+              <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+              <span>React.js</span><span>Node.js</span><span>Bootstrap</span><span>WordPress</span>
+            </div>
+          </div>
+
+          <div class="glass-card skill-group reveal">
+            <h3><i class="fa-solid fa-pen-nib"></i> UI/UX & Graphic Design</h3>
+            <div class="skill-chips">
+              <span>Figma</span><span>Adobe Photoshop</span><span>Canva</span>
+              <span>Wireframing</span><span>Prototyping</span><span>Marketing Creatives</span>
+            </div>
+          </div>
+
+          <div class="glass-card skill-group reveal">
+            <h3><i class="fa-solid fa-screwdriver-wrench"></i> Tools & Software</h3>
+            <div class="skill-chips">
+              <span>Git</span><span>GitHub</span><span>Postman</span>
+              <span>Filmora (Video Editing)</span><span>MS Excel</span><span>PowerPoint</span><span>Word</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Academic Background</span>
+          <h2 class="section-title"><span class="gradient-text">Education</span></h2>
+        </div>
+
+        <div class="edu-grid">
+          <div class="glass-card edu-card reveal">
+            <span class="edu-year">2019 – 2023</span>
+            <h3>B.Sc (MSTCS)</h3>
+            <p>Vikas Degree College</p>
+          </div>
+          <div class="glass-card edu-card reveal">
+            <span class="edu-year">2017 – 2019</span>
+            <h3>Intermediate (MPC)</h3>
+            <p>Sai Sri Junior College</p>
+          </div>
+          <div class="glass-card edu-card reveal">
+            <span class="edu-year">2016 – 2017</span>
+            <h3>SSC</h3>
+            <p>Sri Siddartha E/M School</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Get In Touch</span>
+          <h2 class="section-title">Let's build something <span class="gradient-text">amazing</span></h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <a href="tel:+916302690665" class="glass-card contact-card">
+              <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+              <div>
+                <span>Phone</span>
+                <strong>+91-6302690665</strong>
+              </div>
+            </a>
+            <a href="mailto:saivamshiworkml10@gmail.com" class="glass-card contact-card">
+              <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div>
+                <span>Email</span>
+                <strong>saivamshiworkml10@gmail.com</strong>
+              </div>
+            </a>
+            <div class="glass-card contact-card">
+              <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div>
+                <span>Location</span>
+                <strong>3-1-123, Asifpura, Sircilla, Telangana</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- SMTP / FormSubmit Contact Form (No Backend Needed) -->
+          <form class="glass-card contact-form reveal" id="contactForm" action="https://formsubmit.co/ajax/saivamshiworkml10@gmail.com" method="POST">
+            <!-- FormSubmit Settings -->
+            <input type="hidden" name="_subject" value="New Portfolio Inquiry!" />
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" name="_template" value="table" />
+            <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
+
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Enter your name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell me about your project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+              <span class="btn-text">Send Message</span>
+              <i class="fa-regular fa-paper-plane"></i>
+            </button>
+            <p class="form-note" id="formNote"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Sai Vamshi Vankayala. Designed & built with passion.</p>
+      <a href="#home" class="back-to-top" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+      </a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
